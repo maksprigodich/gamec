@@ -28,11 +28,11 @@ int main() {
 		return 1;
 	}
 	int* arr = (int*)malloc(n * sizeof(int));
-	for (int i = 0; i < n; i++) {
-		scanf_s("%d", &arr[i]);
-	}
 	if(arr == NULL) {
 		return 1;
+	}
+	for (int i = 0; i < n; i++) {
+		scanf_s("%d", &arr[i]);
 	}
 	int c = SelectSort(arr, n);
 	printf("%d", c);
