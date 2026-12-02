@@ -24,9 +24,15 @@ int SelectSort(int* arr, int n) {
 int main() {
 	int n;
 	scanf_s("%d", &n);
+	if(n <= 0){
+		return 1;
+	}
 	int* arr = (int*)malloc(n * sizeof(int));
 	for (int i = 0; i < n; i++) {
 		scanf_s("%d", &arr[i]);
+	}
+	if(arr == NULL) {
+		return 1;
 	}
 	int c = SelectSort(arr, n);
 	printf("%d", c);
