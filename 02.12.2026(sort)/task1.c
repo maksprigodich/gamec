@@ -25,6 +25,9 @@ int main() {
 	for (int i = 0; i < n; i++) {
 		scanf_s("%d", &arr[i]);
 	}
+	if(arr = NULL) {
+		return 1;
+	}
 	BubbleSort(arr, n);
 	for (int i = 0; i < n; i++) {
 		printf("%d ", arr[i]);
